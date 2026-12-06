@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /index-old
+
+Sitemap: https://www.gogreencocopeat.com/sitemap.xml
