@@ -1,0 +1,47 @@
+/* Inner landing pages (product and market pages) */
+.inner-page .page-hero{background:#143d2c;color:#fff;padding:150px 0 64px}
+.inner-page .page-hero h1{color:#fff;font-size:clamp(30px,3.4vw,46px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:0 0 18px}
+.inner-page .page-hero .lead{color:#e3ecd5;font-size:18px;line-height:1.7;max-width:640px}
+.inner-page .page-hero .media-eyebrow{color:#a7c971}
+.inner-page .hero-img{border-radius:8px;box-shadow:0 18px 50px #0006;aspect-ratio:10/7;object-fit:cover;width:100%}
+.inner-page .crumbs{font-size:13px;color:#c8d6c0;margin-bottom:26px}
+.inner-page .crumbs a{color:#fff;text-decoration:underline}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.btn-cta,.btn-ghost{display:inline-block;padding:13px 26px;border-radius:4px;font-weight:700}
+.btn-cta{background:var(--primary-color,#36a944);color:#fff}
+.btn-cta:hover{background:#2c8e38;color:#fff}
+.btn-ghost{border:1px solid #ffffffa0;color:#fff}
+.btn-ghost:hover{background:#ffffff1a;color:#fff}
+.strengths{background:#e3ecd5;padding:20px 0}
+.strengths ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px}
+.strengths li{display:flex;align-items:center;gap:10px;color:#183f2a;font-weight:600;font-size:15px}
+.strengths i{font-size:22px;color:#2c8e38}
+.page-section{padding:64px 0}
+.page-section h2{color:#183f2a;font-weight:700;font-size:clamp(24px,2.4vw,32px);margin-bottom:24px}
+.page-section h3{color:#183f2a}
+.page-section p,.page-section li{font-size:16px;line-height:1.75}
+.page-section.alt-bg{background:#f4f3eb}
+.spec-table{width:100%;max-width:860px;border-collapse:collapse;background:#fff;border:1px solid #dfe5da}
+.spec-table th,.spec-table td{padding:12px 16px;border-bottom:1px solid #dfe5da;text-align:left;vertical-align:top;font-size:15px}
+.spec-table th{width:38%;color:#183f2a;font-weight:600;background:#fafaf6}
+.tbc{background:#fff3bf;color:#7a5600;padding:1px 6px;border-radius:3px;font-size:.92em}
+.check-list{list-style:none;padding:0}
+.check-list li{position:relative;padding-left:30px;margin-bottom:10px}
+.check-list li:before{content:"\2713";position:absolute;left:0;color:#36a944;font-weight:700}
+.steps{padding-left:1.3em}
+.steps li{margin-bottom:10px}
+.quote{background:#f4f3eb}
+.quote-contacts{list-style:none;padding:0;margin:20px 0}
+.quote-contacts li{margin-bottom:10px}
+.quote-contacts i{color:#36a944;margin-right:8px}
+.brochure-link{font-weight:600;text-decoration:underline}
+.quote .php-email-form{background:#fff;padding:28px;border-radius:6px;box-shadow:0 8px 30px #183f2a12}
+.quote .php-email-form button[type=submit]{background:var(--primary-color,#36a944);color:#fff;border:0;padding:12px 30px;border-radius:4px;font-weight:700}
+.related{padding:40px 0 70px}
+.related-links{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.related-links a{display:inline-block;border:1px solid #cbd7c9;border-radius:30px;padding:8px 18px;color:#234c34}
+.related-links a:hover{background:#edf2e8}
+.page-section a:not(.btn-cta){text-decoration:underline}
+
+/* Show the form status messages the scripts toggle with .d-none (main.css hides them by default) */
+.contact .php-email-form .loading:not(.d-none),.contact .php-email-form .error-message:not(.d-none),.contact .php-email-form .sent-message:not(.d-none){display:block}

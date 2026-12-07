@@ -45,3 +45,6 @@ body:has(dialog[open]) {overflow:hidden;}
  [data-aos] {opacity:1!important;transform:none!important;transition:none!important;}
  html {scroll-behavior:auto!important;}
 }
+
+/* Show the form status messages the scripts toggle with .d-none (main.css hides them by default) */
+.contact .php-email-form .loading:not(.d-none),.contact .php-email-form .error-message:not(.d-none),.contact .php-email-form .sent-message:not(.d-none){display:block}
