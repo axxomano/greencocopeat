@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /**
    * Initiate glightbox
    */
-  const glightbox = GLightbox({
+  const glightbox = (typeof GLightbox === 'function') && GLightbox({
     selector: '.glightbox'
   });
 
@@ -171,6 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
    * Animation on scroll function and init
    */
   function aosInit() {
+    if (typeof AOS === 'undefined') return;
     AOS.init({
       duration: 600,
       easing: 'ease-in-out',
